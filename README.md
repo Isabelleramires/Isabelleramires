@@ -2,6 +2,7 @@
 
 🎓 **Information Systems Graduate | Fundação Santo André (FSA)**  
 📘 **MBA in AI Engineering & Multi-Agents | Impacta · In Progress**  
+🏅 **Certified Super SOC Professional | SOC**  
 💻 **Software Development, Process Automation & Data**  
 🔍 Turning operational challenges into practical technology solutions.
 
@@ -26,6 +27,14 @@ Here, I share projects developed in professional and academic contexts, reflecti
 
 - 🎓 **Bachelor's Degree in Information Systems**  
   Fundação Santo André (FSA) | **Completed**
+
+---
+
+### 🏅 Professional Certifications
+
+- **Certified Super SOC Professional (Profissional Super SOC)**  
+  SOC | Super SOC Training Program · 90 hours  
+  Issued: December 2026 | Valid until: December 2028
 
 ---
 
@@ -114,7 +123,6 @@ My current focus is on strengthening my software development skills and explorin
 - 🧩 **Software Engineering** — APIs, architecture, and development best practices.
 - 🤖 **AI Engineering** — Artificial intelligence and multi-agent systems.
 - ⚙️ **Automation** — Workflow orchestration and intelligent process optimization.
-
 
 ---
 
